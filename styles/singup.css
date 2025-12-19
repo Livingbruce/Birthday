@@ -1,0 +1,92 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  height: 100vh;
+  background-image: url(imgs/birthday.jpg);
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  width: 400px;
+  height: 300px;
+  padding: 40px;
+  gap: 40px;
+  background-color: rgba(255,255,255,0.2);
+  backdrop-filter: blur(10px);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  border-radius: 40px;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.input {
+  position: relative;
+  width: 100%;
+}
+
+.input input {
+  color: white;
+  padding: 15px 30px;
+  border: none;
+  outline: none;
+  border-bottom: 1px solid gold;
+  background-color: rgba(0, 0, 0, 0.4);
+  border-radius: 15px;
+  outline: none;
+  transition: 0.5s ease;
+}
+
+.input label {
+  position: absolute;
+  top: 50%;
+  left: 30px;
+  color: white;
+  font-size: 14px;
+  pointer-events: none;
+  transform: translateY(-50%);
+  transition: 0.5s ease;
+}
+
+.input input:focus + label,
+.input input:valid + label {
+  top: -8px;
+  font-size: 12;
+  color: red;
+}
+
+#submit {
+  padding: 15px 80px;
+  border-radius: 80px;
+  border: none;
+  outline: none;
+  background: gold;
+  letter-spacing: 2px;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.5s ease, rotate 0.7s ease;
+}
+
+#submit:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+}
+
+#submit:active {
+  transform: rotateX(180deg);
+}
